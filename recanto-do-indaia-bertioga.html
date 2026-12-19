@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recanto do Indaiá | Casa na Praia do Indaiá, Bertioga</title>
+<meta name="description" content="Casa inteira para até 13 pessoas a 15 minutos a pé da Praia do Indaiá, em Bertioga. Churrasqueira, Wi-Fi, 6 vagas e pets bem-vindos.">
+<meta property="og:title" content="Recanto do Indaiá">
+<meta property="og:description" content="Casa inteira para até 13 pessoas perto da Praia do Indaiá, Bertioga.">
+<meta property="og:image" content="recanto-do-indaia/praia-por-do-sol.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-75MHVB8RJB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-75MHVB8RJB');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE modern boutique beach stay: confident, airy, premium but warm
+   IDEA a design-led hotel site: cinematic photo, glass search bar, editorial sections, app-like booking page
+   PICTURE full-bleed sunset hero with a floating search bar; on the booking page an Airbnb-style mosaic that opens a full-screen gallery
+   COLOUR white ground, deep sea green for bands and actions, sun yellow accent, clay for blocked nights; night = same green, darker
+   TYPE Plus Jakarta Sans 800 tight for display, 400-600 for text
+   LAYOUT home: hero, split intro, beach band, stay options, why-book-direct, CTA; booking: mosaic, two columns (content + sticky card), phone bottom bar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1512);--ink:light-dark(#0f1c17,#eef4f0);--soft:light-dark(#5d6d65,#a3b3aa);--sea:#0f3d32;--sea2:light-dark(#165443,#4aa585);--tint:light-dark(#f1f6f3,#13221c);--sun:#f5b915;--clay:light-dark(#c8553d,#e8826a);--line:light-dark(#e3ebe6,#22352c);--card:light-dark(#ffffff,#111d18);--shadow:0 20px 50px -24px rgba(8,30,22,.35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:100px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.04;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px)}
+h2{font-size:clamp(30px,4vw,48px)}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-block:clamp(56px,8vw,112px)}
+.soft{color:var(--soft)}
+.kick{font-weight:600;color:var(--sea2);margin-bottom:12px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border:0;border-radius:99px;padding:0 26px;font:700 16px "Plus Jakarta Sans",sans-serif;cursor:pointer;background:var(--sea);color:#fff;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.sun{background:var(--sun);color:#0f1c17}
+.btn.line{background:none;border:1.5px solid currentColor;color:inherit}
+.btn:disabled{opacity:.4;cursor:default;transform:none;box-shadow:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .3s,box-shadow .3s;color:#fff}
+nav.solid,body:not(.home) nav{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo img{width:64px;height:64px;border-radius:16px;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+nav .wrap{min-height:88px}
+.menu{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
+.menu a:hover{opacity:1}
+.menu .btn{min-height:44px;padding:0 20px;font-size:15px;opacity:1}
+nav:not(.solid) .menu .btn{background:#fff;color:#0f1c17}
+body:not(.home) nav .menu .btn{background:var(--sea);color:#fff}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;cursor:pointer}
+[data-view]{display:none}[data-view].on{display:block}
+/* hero */
+.hero{position:relative;min-height:100svh;max-height:980px;display:grid;align-items:end;color:#fff;overflow:hidden;background:#0f3d32}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 35%,rgba(0,0,0,.45)),rgba(0,0,0,.4)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(28px,5vw,56px)}
+.hero h1{max-width:12ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero p.sub{font-size:clamp(17px,1.8vw,20px);max-width:34em;margin-top:18px;color:#eef4f0}
+.search{margin-top:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:6px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(16px);border-radius:28px;padding:8px;max-width:860px}
+.search label{display:block;border-radius:20px;padding:10px 18px;cursor:pointer;transition:background .2s}
+.search label:hover{background:rgba(255,255,255,.12)}
+.search small{display:block;font-size:13px;opacity:.85}
+.search input,.search select{all:unset;font-weight:700;font-size:16px;width:100%;color:#fff;cursor:pointer}
+.search input::placeholder{color:rgba(255,255,255,.85);opacity:1}
+.dates input::placeholder{color:var(--soft);opacity:1}
+.search select option{color:#0f1c17}
+.search input::-webkit-calendar-picker-indicator{filter:invert(1)}
+.search .btn{min-height:56px;border-radius:22px}
+.hero .proof{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:22px;font-weight:600;font-size:15px;color:#eef4f0}
+.proof span{display:inline-flex;align-items:center;gap:8px}
+.proof i{width:8px;height:8px;border-radius:50%;background:var(--sun)}
+/* intro */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.stack{position:relative;aspect-ratio:5/4}
+.stack img{position:absolute;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+.stack img:first-child{inset:0 22% 18% 0;width:78%;height:82%}
+.stack img:last-child{right:0;bottom:0;width:50%;height:56%;border:6px solid var(--bg)}
+.split p.big{font-size:clamp(17px,1.6vw,19px);margin-top:18px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.nums div{border-top:2px solid var(--sea2);padding-top:10px}
+.nums strong{display:block;font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.nums span{font-size:14px;color:var(--soft)}
+/* beach */
+.beach{background:var(--sea);color:#fff}
+.beach .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.beach figure{margin:0;border-radius:28px;overflow:hidden;min-height:420px;position:relative}
+.beach figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.beach .kick{color:var(--sun)}
+.spots{display:grid;gap:12px;margin-top:24px}
+.spots div{display:grid;gap:6px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 18px}
+.spots b{justify-self:start;display:inline-block;border-radius:99px;padding:5px 12px;background:var(--sun);color:#0f1c17;font-weight:800;font-size:13px;line-height:1.3}
+.spots p{color:#cfe0d8;font-size:15px}
+/* options */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
+.opt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);border-radius:28px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none}
+.opt .pics{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;min-height:400px}
+.opt .pics img{width:100%;height:100%;object-fit:cover}
+.opt .pics img:first-child{grid-row:span 2}
+.opt .body{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.pill{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;font-size:13px;font-weight:700;border-radius:99px;padding:6px 12px;background:var(--tint);color:var(--sea2)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#2fbf71}
+.price{font-size:15px;color:var(--soft)}.price strong{font-size:28px;color:var(--ink);font-weight:800;letter-spacing:-.02em}
+.feats{display:flex;flex-wrap:wrap;gap:8px}
+.feats span{font-size:14px;border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+/* direct */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.why div{border-radius:24px;background:var(--tint);padding:28px}
+.why svg{width:44px;height:44px;margin-bottom:18px}
+.why p{color:var(--soft);margin-top:8px}
+.cta{position:relative;border-radius:32px;overflow:hidden;color:#fff;padding:clamp(36px,6vw,80px);background:#0f3d32}
+.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.cta>div{position:relative;display:grid;gap:18px;max-width:560px}
+/* booking page */
+.bk-top{padding-top:104px}
+.crumb{font-size:14px;color:var(--soft);margin-bottom:12px}.crumb a{text-decoration:none}
+.bk-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+.bk-title h1{font-size:clamp(30px,4vw,46px)}
+.mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:230px 230px;gap:8px;border-radius:24px;overflow:hidden;margin-top:24px;position:relative}
+.mosaic button{border:0;padding:0;margin:0;cursor:zoom-in;background:var(--tint);overflow:hidden}
+.mosaic button:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .3s}
+.mosaic button:hover img{transform:scale(1.04);filter:brightness(.92)}
+.allbtn{position:absolute;right:16px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0f1c17;border:0;border-radius:99px;padding:12px 18px;font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;box-shadow:var(--shadow)}
+.bk{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:56px;align-items:start;padding-block:40px 96px}
+.bk section+section{border-top:1px solid var(--line);margin-top:36px;padding-top:36px}
+.bk h2{font-size:28px;letter-spacing:-.02em}
+.lead{font-size:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;color:var(--soft);font-weight:500}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.rooms div{border:1px solid var(--line);border-radius:20px;padding:18px}
+.rooms svg{width:34px;height:34px;margin-bottom:10px;color:var(--sea2)}
+.rooms p{color:var(--soft);font-size:15px;margin-top:4px}
+.ams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;margin-top:20px}
+.ams span{display:flex;align-items:center;gap:12px}
+.ams svg{width:26px;height:26px;flex:none;color:var(--sea2)}
+.cal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 12px}
+.nb{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.nb:disabled{opacity:.35;cursor:default}
+.months{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.month h4{margin:0 0 8px;font-size:16px;font-weight:700;text-transform:capitalize}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
+.dow{font-size:13px;color:var(--soft);padding:4px 0}
+.d{height:46px;border:0;background:none;color:var(--ink);font:600 15px "Plus Jakarta Sans",sans-serif;border-radius:50%;cursor:pointer;position:relative}
+.d:hover:not(:disabled){box-shadow:inset 0 0 0 1.5px var(--ink)}
+.d:disabled{color:var(--soft);opacity:.4;cursor:default}
+.d.blk{color:var(--clay);opacity:1;text-decoration:line-through;cursor:not-allowed}
+.d.in{background:var(--tint);border-radius:0}
+.d.s,.d.e{background:var(--sea);color:#fff;opacity:1}
+.d.today::after{content:"";position:absolute;left:50%;bottom:6px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--sun)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--soft)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.msg{min-height:24px;margin-top:8px;font-size:15px;font-weight:600}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--soft);margin-top:8px}
+.card{position:sticky;top:100px;border:1px solid var(--line);border-radius:24px;padding:26px;background:var(--card);box-shadow:var(--shadow)}
+.card .price strong{font-size:30px}
+.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:18px 0 4px}
+.dates button{border:0;background:none;text-align:left;padding:12px 14px;color:var(--ink);cursor:pointer;font:inherit}
+.dates button+button{border-left:1px solid var(--line)}
+.dates small{display:block;font-size:12px;font-weight:700;color:var(--soft)}
+.dates strong{white-space:nowrap}
+label.f{display:block;font-size:14px;font-weight:700;margin:14px 0 6px}
+.card input,.card select{width:100%;font:16px "Plus Jakarta Sans",sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);min-height:48px}
+.row2{display:flex;gap:8px}.row2 input{flex:1}.row2 .btn{min-height:48px;padding:0 18px}
+.ok{color:var(--sea2);font-size:14px;font-weight:700;min-height:20px;margin-top:6px}
+.bad{color:var(--clay)}
+table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:15px}
+td{padding:7px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:800;font-size:18px;border-bottom:0;padding-top:12px}
+tr.disc td{color:var(--sea2)}
+.pay{display:grid;gap:8px;margin-top:16px}
+.wallet{height:52px;border-radius:99px;border:0;font:700 16px "Plus Jakarta Sans",sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;background:#000;color:#fff}
+.wallet.g{background:#fff;color:#000;border:1px solid #747775}
+.wallet:disabled{opacity:.35;cursor:default}
+.note{font-size:13px;color:var(--soft);margin-top:12px;text-align:center}
+.car{position:relative;margin-top:24px;border-radius:24px;overflow:hidden;background:var(--tint)}
+.ctrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:clamp(300px,52vw,560px)}
+.ctrack::-webkit-scrollbar{display:none}
+.ctrack button{flex:0 0 100%;scroll-snap-align:start;border:0;padding:0;margin:0;cursor:zoom-in;background:none}
+.ctrack img{width:100%;height:100%;object-fit:cover}
+.carr{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#0f1c17;font-size:26px;line-height:1;cursor:pointer;box-shadow:var(--shadow)}
+.carr.prev{left:16px}.carr.next{right:16px}
+.ccap{position:absolute;left:16px;bottom:52px;background:rgba(0,0,0,.6);color:#fff;border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}
+.dots{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:4px}
+.dots button{width:24px;height:24px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);transition:width .3s}
+.dots button.on::before{width:22px;border-radius:99px;background:#fff}
+.allbtn{bottom:auto;top:16px}
+.waf{position:fixed;right:20px;bottom:20px;z-index:25;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .2s}
+.waf:hover{transform:scale(1.07)}
+.waf svg{width:32px;height:32px}
+.social{display:flex;gap:10px;margin-top:4px}
+.social a{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.1);display:grid!important;place-items:center;padding:0!important;color:#fff!important;transition:background .2s}
+.social a:hover{background:var(--sun);color:#0f1c17!important}
+.social svg{width:22px;height:22px}
+.btn.wa{background:#25d366;color:#0f1c17}
+.mbar{display:none}
+/* kitnet hidden page */
+.kgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-top:24px}
+.kgrid>div{border-radius:24px;overflow:hidden;background:var(--tint);position:relative}
+.kgrid img{width:100%;height:100%;object-fit:cover}
+.kgrid .plan{background:#fff;padding:14px;display:grid;place-items:center}.kgrid .plan img{object-fit:contain;max-height:440px}
+.tagx{position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.6);color:#fff;border-radius:99px;padding:6px 12px;font-size:13px;font-weight:700}
+/* overlays */
+.ov{position:fixed;inset:0;z-index:40;display:none}
+.ov.on{display:block}
+#all{background:var(--bg);overflow-y:auto}
+#all .bar{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);z-index:1}
+.masonry{columns:2 340px;column-gap:10px;max-width:1100px;margin:24px auto 60px;padding:0 max(5vw,16px)}
+.masonry button{display:block;width:100%;border:0;padding:0;margin:0 0 10px;background:none;cursor:zoom-in;border-radius:16px;overflow:hidden;break-inside:avoid;position:relative}
+.masonry span{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;border-radius:99px;padding:4px 10px;font-size:13px;font-weight:600}
+#lb{background:#050b09;color:#fff;display:none;grid-template-rows:auto minmax(0,1fr) auto}
+#lb.on{display:grid}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;gap:12px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 100%;scroll-snap-align:center;margin:0;display:grid;place-items:center;padding:0 clamp(8px,6vw,80px)}
+.track img{max-width:100%;max-height:calc(100svh - 190px);border-radius:12px;object-fit:contain}
+.thumbs{display:flex;gap:6px;overflow-x:auto;padding:10px 16px 16px;justify-content:safe center}
+.thumbs button{flex:none;width:72px;height:52px;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;opacity:.55;cursor:pointer;background:none}
+.thumbs button.on{border-color:#fff;opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.circ{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font-size:20px;cursor:pointer}
+#all .circ{border-color:var(--line);background:var(--card);color:var(--ink)}
+.arrows{display:flex;gap:8px}
+#modal{background:rgba(5,20,15,.6);place-items:center;padding:16px}
+#modal.on{display:grid}
+.sheet{background:var(--card);color:var(--ink);border-radius:26px;padding:26px;max-width:420px;width:100%}
+.sheet h3{font-size:24px;margin-bottom:8px}
+.card-mock{border-radius:16px;padding:18px;background:linear-gradient(135deg,#165443,#0b2a22);color:#fff;margin:14px 0;font-variant-numeric:tabular-nums}
+footer{background:var(--sea);color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h4{margin:0 0 10px;font-size:15px}
+footer a{display:block;padding:5px 0;text-decoration:none;color:#d7e6df}
+footer a:hover{color:#fff}
+.sample{font-size:13px;opacity:.75;margin-top:14px}
+@media(prefers-reduced-motion:no-preference){.hero>img{animation:kb 18s ease-out both}@keyframes kb{from{transform:scale(1.1)}}}
+@media(max-width:1000px){.bk{grid-template-columns:minmax(0,1fr)}.card{position:static}.opt{grid-template-columns:minmax(0,1fr)}.beach .grid,.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.menu li.m{display:none}.search{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.search label:nth-child(3){grid-column:span 2}.search .btn{grid-column:span 2}.why{grid-template-columns:minmax(0,1fr)}.rooms{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:minmax(0,1fr)}.months .month+.month{display:none}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:minmax(0,1fr)}.kgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:240px 130px}.mosaic button:first-child{grid-column:span 2;grid-row:span 1}.mosaic button:nth-child(n+4){display:none}.ams{grid-template-columns:minmax(0,1fr)}.opt .pics{min-height:280px}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--card);border-top:1px solid var(--line);padding:10px 16px;align-items:center;justify-content:space-between;gap:12px}
+}
+</style>
+<style id="tema">
+/* TEMA DA CASA: mesmo estilo do manual e das plaquinhas e da parede da sala
+   creme, tinta, azul, vermelho, amarelo; Fraunces + DM Sans; sol, arco e diagonal */
+:root{--bg:light-dark(#F4ECDD,#141b26);--ink:light-dark(#1D2633,#F4ECDD);--soft:light-dark(#5b5f66,#c9c1b2);--sea:#23407A;--sea2:light-dark(#23407A,#8fb0ea);--red:#C2392D;--sun:#F2B134;--tint:light-dark(#EADFCB,#1d2533);--line:light-dark(#d9ccb4,#2c3647);--card:light-dark(#FBF6EC,#1a2230);--clay:#C2392D;--shadow:0 18px 40px -22px rgba(29,38,51,.45)}
+body{font-family:"DM Sans",system-ui,sans-serif;background-image:radial-gradient(rgba(29,38,51,.05) 1px,transparent 1.2px);background-size:6px 6px}
+h1,h2,h3,.logo span,.nums strong,.stats strong,.price strong{font-family:Fraunces,Georgia,serif;letter-spacing:-.015em}
+h1,h2{font-weight:600}
+.kick{font:600 15px "DM Sans",sans-serif;color:var(--red);display:inline-flex;align-items:center;gap:8px}
+.kick::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 3px color-mix(in srgb,var(--sun) 35%,transparent)}
+.btn{font-family:"DM Sans",sans-serif;background:var(--sea)}
+.btn.sun{background:var(--sun);color:#1D2633}
+.btn.red{background:var(--red);color:#fff}
+.btn:hover{transform:translateY(-3px) rotate(-.5deg)}
+/* nav */
+nav,nav.solid,body:not(.home) nav{background:color-mix(in srgb,var(--bg) 94%,transparent);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+nav:not(.solid) .menu .btn,body:not(.home) nav .menu .btn{background:var(--red);color:#fff}
+.logo img{width:72px;height:72px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--sea),0 6px 18px rgba(0,0,0,.18);transition:transform .4s}
+.logo:hover img{transform:rotate(-8deg) scale(1.04)}
+.logo span{font-size:22px;font-weight:700}
+nav .wrap{min-height:96px}
+.menu a:not(.btn){position:relative}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;border-radius:3px;background:var(--sun);transform:scaleX(0);transition:transform .25s}
+.menu a:not(.btn):hover::after{transform:scaleX(1)}
+/* hero landing */
+.hero{min-height:auto;max-height:none;display:block;background:var(--bg);color:var(--ink);padding-top:110px;overflow:hidden;position:relative}
+.hero::after{display:none}
+.hero .wall{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hgrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(24px,4vw,56px) clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(42px,6vw,80px);max-width:11ch;text-shadow:none;line-height:1}
+.hero p.sub{color:var(--soft);font-size:clamp(17px,1.6vw,20px)}
+.seal{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--ink);border-radius:99px;padding:6px 14px 6px 6px;font-weight:700;font-size:14px;margin-bottom:18px}
+.seal i{width:26px;height:26px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.seal i::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--sun)}
+.search{background:var(--card);border:1.5px solid var(--ink);backdrop-filter:none;box-shadow:6px 6px 0 var(--ink);max-width:640px;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:24px}
+.search label{border-radius:16px}.search label:hover{background:var(--tint)}
+.search input,.search select{color:var(--ink)}
+.search input::placeholder{color:var(--soft)}
+.search input::-webkit-calendar-picker-indicator{filter:none}
+.search .btn{grid-column:1/-1;background:var(--red);color:#fff;min-height:54px;border-radius:18px}
+.harch{position:relative;aspect-ratio:4/5;max-height:640px;justify-self:center;width:min(100%,520px)}
+.harch .sunb{position:absolute;width:46%;aspect-ratio:1;border-radius:50%;background:var(--sun);right:-6%;top:-4%;z-index:0}
+.harch .sunb::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:3px dashed var(--sun);animation:spin 40s linear infinite}
+.harch .ph{position:absolute;inset:0 6% 0 0;border-radius:999px 999px 28px 28px;overflow:hidden;border:6px solid var(--card);box-shadow:var(--shadow);z-index:1}
+.harch .ph img{width:100%;height:100%;object-fit:cover}
+.harch .ring{position:absolute;inset:-14px calc(6% - 14px) -14px -14px;border:2px solid var(--sea);border-radius:999px 999px 40px 40px;z-index:0}
+.harch .stamp{position:absolute;left:-28px;bottom:36px;z-index:2;width:128px;height:128px;border-radius:50%;background:var(--sea);color:#F4ECDD;display:grid;place-items:center;text-align:center;font:700 15px/1.15 Fraunces,serif;box-shadow:var(--shadow);transform:rotate(-10deg);transition:transform .4s}
+.harch .stamp b{display:block;font-size:34px;color:var(--sun)}
+.harch:hover .stamp{transform:rotate(4deg) scale(1.05)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{position:relative;z-index:1;background:var(--sea);color:#F4ECDD;transform:rotate(-1.5deg);margin:0 -2vw;padding:14px 0;overflow:hidden;white-space:nowrap;font:600 20px Fraunces,serif;box-shadow:0 8px 0 var(--sun)}
+.marquee div{display:inline-flex;gap:36px;animation:mq 32s linear infinite;padding-right:36px}
+.marquee span{display:inline-flex;align-items:center;gap:36px}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--sun)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* intro em arcos */
+.stack img{border-radius:999px 999px 24px 24px;border:6px solid var(--card)}
+.stack img:last-child{border-radius:24px;border-color:var(--card)}
+.stack::before{content:"";position:absolute;left:-18px;bottom:6%;width:34%;aspect-ratio:1;border-radius:50%;background:var(--sun);z-index:0}
+.stack img{z-index:1}
+.nums div{border-top:3px solid var(--red)}
+.nums strong{color:var(--sea2)}
+/* praia */
+.beach{background:var(--sea);position:relative;overflow:hidden}
+.beach::before{content:"";position:absolute;right:-8%;top:-30%;width:46%;aspect-ratio:1;border-radius:50%;background:var(--sun);opacity:.95}
+.beach::after{display:none}
+.beach .wrap{position:relative;z-index:1}
+.beach figure{border-radius:999px 999px 28px 28px;border:6px solid #F4ECDD}
+.beach .kick{color:var(--sun)}
+.beach h2{color:#F4ECDD}
+.spots div{background:rgba(244,236,221,.08);border-color:rgba(244,236,221,.2);transition:transform .25s,background .25s}
+.spots div:hover{transform:translateX(6px);background:rgba(244,236,221,.14)}
+.spots b{background:var(--sun);color:#1D2633}
+/* opção */
+.opt{border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--sea);background:var(--card);transition:transform .3s,box-shadow .3s}
+.opt:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 var(--sea)}
+.opt .pics img:first-child{border-radius:0 0 0 0}
+.pill{background:color-mix(in srgb,var(--sun) 30%,transparent);color:var(--ink)}
+.feats span{border-color:var(--ink);background:var(--bg)}
+/* diferenciais coloridos */
+.why div{color:#F4ECDD;position:relative;overflow:hidden;transition:transform .3s}
+.why div:hover{transform:translateY(-6px) rotate(-.6deg)}
+.why div:nth-child(1){background:var(--sea)}
+.why div:nth-child(2){background:var(--red)}
+.why div:nth-child(3){background:var(--sun);color:#1D2633}
+.why div p{color:inherit;opacity:.88}
+.why div::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;border:3px solid currentColor;opacity:.25}
+.why svg{background:#F4ECDD;border-radius:50%;padding:6px}
+/* reserva */
+.car{border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--sea)}
+.carr{background:var(--sun);color:#1D2633}
+.dots button.on::before{background:var(--sun)}
+.card{border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--red);background:var(--card)}
+.rooms div{background:var(--card);border-color:var(--line);transition:border-color .2s,transform .2s}
+.rooms div:hover{border-color:var(--sea);transform:translateY(-3px)}
+.rooms svg,.ams svg{color:var(--red)}
+.btn.ab{background:#fff;color:#FF385C;border:1.5px solid #FF385C}
+.btn.ab:hover{background:#FF385C;color:#fff}
+.btn.ab svg{width:22px;height:22px}
+footer{background:var(--sea);position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;right:6%;top:-70px;width:160px;height:160px;border-radius:50%;background:var(--sun)}
+footer .wrap{position:relative}
+footer .logo img{box-shadow:0 0 0 3px var(--sun)}
+.social a:hover{background:var(--sun)}
+.crumb a{color:var(--red)}
+.opt .pics.car2{display:block;position:relative;min-height:420px;overflow:hidden;background:var(--tint)}
+.car2 .ctrack{position:absolute;inset:0;height:auto}
+.car2 .ctrack div{flex:0 0 100%;scroll-snap-align:start}
+.car2 .ctrack img{width:100%;height:100%;object-fit:cover}
+.car2 .ccap{bottom:48px}
+@media(max-width:680px){.opt .pics.car2{min-height:300px}}
+.locg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.mapbox{position:relative;border-radius:28px;overflow:hidden;border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--sun);aspect-ratio:600/440}
+.mapbox svg{display:block;width:100%;height:100%}
+.ml{position:absolute;transform:translateY(-50%);background:var(--card);color:#1D2633;border:1.5px solid #1D2633;border-radius:99px;padding:4px 10px;font:700 14px "DM Sans",sans-serif;white-space:nowrap}
+.ml.s{font-weight:600;font-size:13px;background:#F4ECDD}
+.ml.sea{background:#F2B134}
+:root[data-theme=dark] .ml{background:#F4ECDD}
+.near{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.near div{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;transition:transform .25s,border-color .25s}
+.near div:hover{transform:translateY(-4px);border-color:var(--sea2)}
+.near b{display:inline-block;background:var(--sea);color:#F4ECDD;border-radius:99px;padding:3px 10px;font-size:12px;margin-bottom:8px}
+.near h3{font-size:18px}.near p{color:var(--soft);font-size:15px;margin-top:4px}
+.tours{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.tours article{background:var(--card);border:1.5px solid var(--ink);border-radius:22px;padding:22px;box-shadow:6px 6px 0 var(--sea);transition:transform .25s}
+.tours article:nth-child(3n+2){box-shadow:6px 6px 0 var(--red)}.tours article:nth-child(3n){box-shadow:6px 6px 0 var(--sun)}
+.tours article:hover{transform:translate(-3px,-3px)}
+.tours b{display:inline-block;background:var(--sun);color:#1D2633;border-radius:99px;padding:3px 10px;font-size:12px;margin-bottom:10px}
+.tours p{color:var(--soft);margin-top:6px}
+.tours .todo{border-style:dashed}
+@media(max-width:900px){.locg{grid-template-columns:minmax(0,1fr)}.tours{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.near{grid-template-columns:minmax(0,1fr)}.ml{font-size:11px;padding:3px 7px}.ml.s{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.marquee div,.harch .sunb::before{animation:none}}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.harch{width:min(86%,420px);order:-1}.hero{padding-top:104px}}
+@media(max-width:600px){.logo img{width:56px;height:56px}.logo span{font-size:18px}nav .wrap{min-height:80px}.search{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.search label:nth-child(3){grid-column:1/-1}.harch .stamp{width:100px;height:100px;font-size:13px;left:-10px}.harch .stamp b{font-size:26px}.marquee{font-size:17px}}
+</style>
+</head>
+<body class="home">
+<nav id="nav"><div class="wrap">
+ <a class="logo" href="#inicio" aria-label="Recanto do Indaiá, início"><img src="recanto-do-indaia/logo.jpg" alt="Logo Recanto do Indaiá"><span>Recanto do Indaiá</span></a>
+ <ul class="menu"><li class="m"><a href="#inicio" data-go="casa-intro">A casa</a></li><li class="m"><a href="#inicio" data-go="praia">A praia</a></li><li class="m"><a href="#inicio" data-go="localizacao">Localização</a></li><li class="m"><a href="#reservar" data-go="galeria">Fotos</a></li><li><a class="btn" href="#reservar">Reservar</a></li></ul>
+</div></nav>
+
+<main>
+<!-- INÍCIO -->
+<div data-view="inicio">
+ <header class="hero">
+  <div class="wrap hgrid">
+   <div>
+    <span class="seal"><i></i>Bertioga · Praia do Indaiá</span>
+    <h1>Seu refúgio na Praia do Indaiá</h1>
+    <p class="sub">Casa inteira para até 13 pessoas, em frente a uma reserva natural. Sol, mar e churrasco com quem você gosta.</p>
+    <form class="search" id="search" style="margin-top:28px">
+     <label><small>Entrada</small><input type="text" id="sIn" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off"></label>
+     <label><small>Saída</small><input type="text" id="sOut" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off"></label>
+     <label><small>Hóspedes</small><select id="sG"></select></label>
+     <button class="btn sun" type="submit">Ver disponibilidade</button>
+    </form>
+   </div>
+   <div class="harch"><span class="sunb"></span><span class="ring"></span><div class="ph"><img src="recanto-do-indaia/praia-por-do-sol.jpg" alt="Pôr do sol na Praia do Indaiá"></div><div class="stamp"><div><b>13</b>hóspedes<br>casa inteira</div></div></div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div><span>Casa inteira</span><span>Praia segura</span><span>Churrasqueira privativa</span><span>Pets bem-vindos</span><span>Reserva pelo WhatsApp</span><span>Pôr do sol na areia</span><span>Casa inteira</span><span>Praia segura</span><span>Churrasqueira privativa</span><span>Pets bem-vindos</span><span>Reserva pelo WhatsApp</span><span>Pôr do sol na areia</span></div></div>
+ </header>
+
+ <section class="band" id="casa-intro">
+  <div class="wrap split">
+   <div class="stack"><img src="recanto-do-indaia/sala.jpg" alt="Sala de estar da casa" loading="lazy"><img src="recanto-do-indaia/churrasqueira.jpg" alt="Área da churrasqueira" loading="lazy"></div>
+   <div>
+    <span class="kick">A casa</span>
+    <h2>Espaço para família e amigos</h2>
+    <p class="big soft">Uma casa ampla numa rua tranquila, ao lado da Riviera de São Lourenço. Churrasqueira privativa, cozinha completa e quintal. Seu pet é bem-vindo.</p>
+    <div class="nums"><div><strong>13</strong><span>hóspedes</span></div><div><strong>3</strong><span>quartos</span></div><div><strong>11</strong><span>camas</span></div><div><strong>3</strong><span>banheiros</span></div></div>
+    <p style="margin-top:28px"><a class="btn" href="#reservar">Ver a casa e as datas</a></p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band beach" id="praia">
+  <div class="wrap grid">
+   <figure><img src="recanto-do-indaia/praia-entardecer.jpg" alt="Fim de tarde na Praia do Indaiá" loading="lazy"></figure>
+   <div>
+    <span class="kick">A praia</span>
+    <h2>Faixa de areia extensa, mar e pôr do sol</h2>
+    <div class="spots">
+     <div><b>800 m da casa · 15 min a pé · 5 min de carro</b><h3>Praia do Indaiá</h3><p>A praia da casa. Ondas leves, boas para banho.</p></div>
+     <div><b>Praia segura</b><h3>Policiamento na orla</h3><p>Praia tranquila e com policiamento, para curtir com a família.</p></div>
+     <div><b>Mar sem ondas</b><h3>Canto do Indaiá</h3><p>O morro protege o mar, que fica calmo. Ótimo para crianças.</p></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+<section class="band" id="localizacao">
+  <div class="wrap locg">
+   <div class="mapbox">
+    <svg viewBox="0 0 600 440" role="img" aria-label="Mapa ilustrativo: a casa fica na Praia do Indaiá, perto do reservatório da Sabesp, entre o centro de Bertioga e a Riviera de São Lourenço">
+     <rect width="600" height="440" fill="#EADFCB"/>
+     <path d="M0 300 C 120 270 220 300 330 285 S 520 250 600 240 V440 H0Z" fill="#23407A"/>
+     <path d="M0 300 C 120 270 220 300 330 285 S 520 250 600 240" stroke="#F4ECDD" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"/>
+     <g fill="#8fae86" opacity=".55"><ellipse cx="300" cy="90" rx="180" ry="60"/><ellipse cx="120" cy="120" rx="110" ry="50"/><ellipse cx="500" cy="100" rx="110" ry="50"/></g>
+     <path d="M20 250 C 150 230 260 255 330 240 S 500 205 590 200" stroke="#1D2633" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" fill="none" opacity=".5"/>
+     <ellipse cx="318" cy="168" rx="46" ry="26" fill="#5b8fd1" stroke="#23407A" stroke-width="3"/>
+     <circle cx="70" cy="262" r="10" fill="#1D2633"/><circle cx="545" cy="214" r="10" fill="#1D2633"/>
+     <circle cx="330" cy="250" r="34" fill="#C2392D" opacity=".22"><animate attributeName="r" values="26;40;26" dur="3s" repeatCount="indefinite"/></circle>
+     <circle cx="330" cy="250" r="16" fill="#C2392D" stroke="#F4ECDD" stroke-width="4"/>
+     <circle cx="470" cy="80" r="30" fill="#F2B134"/>
+    </svg>
+    <span class="ml" style="left:47%;top:63%">Recanto do Indaiá</span>
+    <span class="ml s" style="left:46%;top:30%">Reservatório Indaiá (Sabesp)</span>
+    <span class="ml s" style="left:4%;top:51%">Centro de Bertioga · 10 km</span>
+    <span class="ml s" style="right:3%;top:40%">Riviera · 15 min de carro</span>
+    <span class="ml s sea" style="left:42%;top:80%">Praia do Indaiá</span>
+   </div>
+   <div>
+    <span class="kick">Localização</span>
+    <h2>Tudo pertinho, sem perder o sossego</h2>
+    <p class="soft" style="margin-top:12px">Localização aproximada. O endereço completo é enviado na confirmação da reserva.</p>
+    <div class="near">
+     <div><b>Referência</b><h3>Reservatório do Indaiá</h3><p>A casa fica perto do reservatório de água da Sabesp, fácil de achar.</p></div>
+     <div><b>Perto da casa</b><h3>Mercados e comércio</h3><p>Mercados e comércio do bairro por perto para as compras do dia a dia.</p></div>
+     <div><b>10 km</b><h3>Centro de Bertioga</h3><p>Feira de artesanato, restaurantes, peixaria e o Forte São João.</p></div>
+     <div><b>15 min de carro</b><h3>Riviera de São Lourenço</h3><p>Restaurantes, lojas e passeios.</p></div>
+    </div>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Praia+do+Indai%C3%A1%2C+Bertioga+SP" target="_blank" rel="noopener" style="margin-top:24px">Abrir no Google Maps</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="opcoes">
+  <div class="wrap">
+   <div class="head"><div><span class="kick">Hospedagem</span><h2>Onde você vai ficar</h2></div></div>
+   <div class="opt">
+    <div class="pics car2" id="car2" aria-roledescription="carrossel" aria-label="Fotos da casa"><div class="ctrack" id="c2track"></div><button class="carr prev" id="c2Prev" aria-label="Foto anterior">‹</button><button class="carr next" id="c2Next" aria-label="Próxima foto">›</button><div class="ccap" id="c2cap"></div><div class="dots" id="c2dots"></div></div>
+    <div class="body">
+     <span class="pill"><i></i>Disponível para reserva</span>
+     <h3 style="font-size:30px;font-weight:800;letter-spacing:-.02em">Casa Recanto do Indaiá</h3>
+     <p class="soft">Casa inteira com 3 quartos, 3 banheiros, churrasqueira e quintal, na Praia do Indaiá.</p>
+     <div class="feats"><span>Até 13 hóspedes</span><span>11 camas</span><span>Pets</span><span>Wi-Fi</span></div>
+     <a class="btn" href="#reservar" style="align-self:flex-start">Ver detalhes e reservar</a>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" style="padding-top:0">
+  <div class="wrap">
+   <div class="head"><div><span class="kick">Diferenciais</span><h2>Por que escolher o Recanto</h2></div></div>
+   <div class="why">
+    <div><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="8" width="36" height="32" rx="8" fill="var(--sea)"/><rect x="4" y="8" width="36" height="9" rx="4" fill="var(--sun)"/><circle cx="15" cy="27" r="3" fill="#fff"/><circle cx="29" cy="27" r="3" fill="#fff"/></svg><h3>Casa inteira só para vocês</h3><p>Sem dividir espaço: 3 quartos, quintal e churrasqueira para o grupo.</p></div>
+    <div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4l15 6v11c0 9-6 16-15 19C13 37 7 30 7 21V10z" fill="var(--sea)"/><path d="M15 22l5 5 9-10" stroke="var(--sun)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Praia segura</h3><p>A Praia do Indaiá é tranquila e tem policiamento.</p></div>
+    <div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="#25d366"/><path d="M14 30l1.5-4.5A9 9 0 1 1 19 29z" fill="#fff"/></svg><h3>Reserva direto pelo WhatsApp</h3><p>Fale com a gente e combine tudo direto. Se preferir, também dá para reservar pelo Airbnb.</p></div>
+   </div>
+  </div>
+ </section>
+
+</div>
+
+<!-- RESERVA DA CASA -->
+<div data-view="reservar">
+ <div class="wrap bk-top">
+  <div class="crumb"><a href="#inicio">Início</a> / Reservar a casa</div>
+  <div class="bk-title"><div><h1>Casa Recanto do Indaiá</h1><div class="facts"><span>Bertioga, SP</span><span>13 hóspedes</span><span>3 quartos</span><span>11 camas</span><span>3 banheiros</span></div></div><span class="pill"><i></i>Disponível para reserva</span></div>
+  <div class="car" id="galeria" aria-roledescription="carrossel" aria-label="Fotos da casa"><div class="ctrack" id="ctrack"></div><button class="carr prev" id="cPrev" aria-label="Foto anterior">‹</button><button class="carr next" id="cNext" aria-label="Próxima foto">›</button><div class="ccap" id="ccap"></div><div class="dots" id="dots"></div><button class="allbtn" id="openAll"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" fill="currentColor"/></svg>Ver todas</button></div>
+ </div>
+ <div class="wrap bk">
+  <div>
+   <section>
+    <p class="lead">Casa espaçosa em frente a uma reserva natural, na Praia do Indaiá, numa rua tranquila ao lado da Riviera de São Lourenço. Ideal para famílias e grupos de amigos que querem descansar perto do mar.</p>
+   </section>
+   <section>
+    <h2>Onde você vai dormir</h2>
+    <div class="rooms">
+     <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 26V10M3 20h28v6M31 20v-4a4 4 0 0 0-4-4H15v8"/><circle cx="9" cy="15" r="3"/></svg><h3>Quarto 1</h3><p>1 cama de casal e 2 de solteiro</p></div>
+     <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 26V10M3 20h28v6M31 20v-4a4 4 0 0 0-4-4H15v8"/><circle cx="9" cy="15" r="3"/></svg><h3>Quarto 2</h3><p>1 cama king</p></div>
+     <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4v26M28 4v26M6 13h22M6 24h22"/></svg><h3>Quarto 3</h3><p>1 cama de solteiro e 3 beliches</p></div>
+    </div>
+   </section>
+   <section>
+    <h2>Conforto e comodidades</h2>
+    <p class="soft" style="margin-top:6px">Casa ampla e confortável, pensada para o grupo descansar de verdade.</p>
+    <div class="ams">
+     <span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h18l-2 6H6zM9 12V8M13 12V6M17 12V8M8 18l-2 5M18 18l2 5"/></svg>Churrasqueira privativa</span>
+     <span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><circle cx="17" cy="9" r="2"/><path d="M4 14h18"/></svg>Cozinha completa</span>
+     <span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10a15 15 0 0 1 20 0M7 14a9 9 0 0 1 12 0M11 18a3 3 0 0 1 4 0"/><circle cx="13" cy="21" r="1" fill="currentColor"/></svg>Wi-Fi</span>
+     <span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="4"/><path d="M10 18V8h4a3 3 0 0 1 0 6h-4"/></svg>Estacionamento grátis para 6 carros</span>
+     <span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8" cy="9" r="2"/><circle cx="18" cy="9" r="2"/><circle cx="5" cy="15" r="2"/><circle cx="21" cy="15" r="2"/><path d="M9 21c0-3 2-5 4-5s4 2 4 5z"/></svg>Pets bem-vindos</span>
+     <span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="8" r="4"/><path d="M2 20c3-2 5-2 8 0s5 2 8 0 5-2 6-1"/></svg>Praia a 800 m</span>
+    </div>
+   </section>
+   <section id="cal">
+    <h2>Como reservar</h2>
+    <p class="soft" style="margin-top:6px">Reserve direto com a gente pelo WhatsApp. Se preferir, a casa também está no Airbnb.</p>
+    <div class="rooms" style="margin-top:20px"><div><h3>1. Datas</h3><p>Escolha entrada, saída e hóspedes. Mínimo de 2 noites.</p></div><div><h3>2. WhatsApp</h3><p>A mensagem já vai com as datas. Confirmamos preço e disponibilidade.</p></div><div><h3>3. Pronto</h3><p>Combinamos o pagamento e sua reserva está garantida.</p></div></div>
+   </section>
+   <section class="faq">
+    <h2 style="margin-bottom:8px">Bom saber</h2>
+    <details><summary>Qual é a estadia mínima?</summary><p>2 noites, em qualquer época do ano.</p></details>
+    <details><summary>Como funciona o pagamento?</summary><p>Na reserva direta, combinamos o pagamento pelo WhatsApp. Pelo Airbnb, vale o pagamento de lá.</p></details>
+    <details><summary>A praia é segura?</summary><p>Sim. A Praia do Indaiá é tranquila e tem policiamento.</p></details>
+    <details><summary>Posso levar meu pet?</summary><p>Sim, pets são bem-vindos.</p></details>
+   </section>
+  </div>
+  <aside class="card" id="book" aria-label="Sua reserva">
+   <h3 style="font-size:24px;font-weight:800">Escolha suas datas</h3>
+   <form id="bform">
+   <div class="dates"><label style="padding:12px 14px;display:block"><small>ENTRADA</small><input type="text" id="bIn" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label><label style="padding:12px 14px;display:block;border-left:1px solid var(--line)"><small>SAÍDA</small><input type="text" id="bOut" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label></div>
+   <label class="f" for="guests">Hóspedes</label><select id="guests"></select>
+   <div class="msg" id="msg" role="status"></div>
+   <a class="btn wa" id="waLink" href="https://wa.me/5511966203733" target="_blank" rel="noopener" style="width:100%;margin-top:8px"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.300.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Reservar pelo WhatsApp</a>
+   </form>
+   <a class="btn ab" id="abLink" href="https://www.airbnb.com.br/rooms/1810973436782181208" target="_blank" rel="noopener" style="width:100%;margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15c-2-3-4-6-4-8a4 4 0 0 1 8 0c0 2-2 5-4 8zm0 0c-2 3-4 5-6 5a3 3 0 0 1-2-5l6-11M12 15c2 3 4 5 6 5a3 3 0 0 0 2-5l-6-11"/></svg>Reservar pelo Airbnb</a>
+   <p class="note">A mensagem do WhatsApp já vai com as datas e o número de hóspedes.</p>
+  </aside>
+ </div>
+</div>
+
+<!-- PASSEIOS: página pronta, escondida (sem link) até a Leticia liberar -->
+<div data-view="passeios">
+ <div class="wrap bk-top" style="padding-bottom:80px">
+  <div class="crumb"><a href="#inicio">Início</a> / Passeios e onde comer</div>
+  <h1 style="font-size:clamp(32px,4.4vw,52px)">Passeios e dicas por perto</h1>
+  <p class="soft" style="margin-top:10px;max-width:60ch">Nossas indicações para aproveitar Bertioga além da praia. Em breve, alguns destes passeios também poderão ser reservados pelas Experiências do Airbnb.</p>
+  <div class="tours">
+   <article><b>Trilha</b><h3>Poço do Limão e Cachoeira do Guaratuba</h3><p>Trilha na Mata Atlântica com poços, cachoeiras e pequenas praias de rio. Feita com guia credenciado.</p></article>
+   <article><b>Água</b><h3>Caiaque e stand up</h3><p>Remada no mar calmo do Canto do Indaiá ou nos rios da região.</p></article>
+   <article><b>Bike</b><h3>Passeio de bike</h3><p>Pedal pela orla e pelos bairros de Bertioga.</p></article>
+   <article><b>Trilha</b><h3>Trilha do Itaguaré</h3><p>Trilha curta entre restinga, mangue e praia. Pode ser feita sem guia.</p></article>
+   <article><b>História</b><h3>Forte São João</h3><p>Forte histórico no centro de Bertioga, perto da feira de artesanato.</p></article>
+   <article><b>Barco</b><h3>Balsa e Praia Branca</h3><p>Do centro, a balsa leva ao Guarujá. De lá, uma trilha chega à Praia Branca e à vila de pescadores.</p></article>
+  </div>
+  <h2 style="margin-top:56px">Onde comer</h2>
+  <div class="tours">
+   <article><b>Centro</b><h3>Peixaria e mercado de peixe</h3><p>Peixe, camarão e lula frescos para o churrasco da casa.</p></article>
+   <article><b>Praia</b><h3>Quiosques da orla</h3><p>Petiscos com pé na areia, a poucos passos do mar.</p></article>
+   <article class="todo"><b>Indicação da casa</b><h3>Restaurantes favoritos</h3><p>Lista de restaurantes recomendados pela anfitriã.</p></article>
+  </div>
+ </div>
+</div>
+
+<!-- KITNETS: páginas prontas, sem link no menu até 2027 -->
+<div data-view="kitnet" id="kitnet"></div>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div><a class="logo" href="#inicio" style="color:#fff"><img src="recanto-do-indaia/logo.jpg" alt="Logo Recanto do Indaiá"><span>Recanto do Indaiá</span></a><p style="color:#cfe0d8;margin-top:14px;max-width:30em">Casa de praia na Praia do Indaiá, em Bertioga/SP.</p></div>
+  <div><h4>Navegue</h4><a href="#inicio" data-go="casa-intro">A casa</a><a href="#inicio" data-go="praia">A praia</a><a href="#reservar">Reservar</a></div>
+  <div><h4>Fale com a gente</h4><div class="social"><a href="https://wa.me/5511966203733" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.300.9 2.5 1.1 2.700.1.2 1.8 2.8 4.4 3.9 1.600.7 2.300.8 3.100.6.5-.1 1.4-.6 1.6-1.100.2-.6.2-1 .1-1.1l-.5-.3z"/></svg></a><a href="https://www.instagram.com/recantodoindaia" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://www.airbnb.com.br/rooms/1810973436782181208" aria-label="Airbnb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15c-2-3-4-6-4-8a4 4 0 0 1 8 0c0 2-2 5-4 8zm0 0c-2 3-4 5-6 5a3 3 0 0 1-2-5l6-11M12 15c2 3 4 5 6 5a3 3 0 0 0 2-5l-6-11"/></svg></a></div><p style="color:#cfe0d8;margin-top:12px;font-size:15px">WhatsApp (11) 96620-3733</p></div>
+ </div>
+</footer>
+<a class="waf" id="waf" href="https://wa.me/5511966203733?text=Ol%C3%A1!%20Quero%20reservar%20o%20Recanto%20do%20Indai%C3%A1." target="_blank" rel="noopener" aria-label="Reservar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.300.9 2.5 1.1 2.700.1.2 1.8 2.8 4.4 3.9 1.600.7 2.300.8 3.100.6.5-.1 1.4-.6 1.6-1.100.2-.6.2-1 .1-1.1l-.5-.3z"/></svg></a>
+
+<div class="ov" id="all" role="dialog" aria-modal="true" aria-label="Todas as fotos"><div class="bar"><strong>Todas as fotos</strong><button class="circ" id="allX" aria-label="Fechar">✕</button></div><div class="masonry" id="masonry"></div></div>
+<div class="ov" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><div class="bar"><button class="circ" id="lbX" aria-label="Fechar">✕</button><span id="lbC"></span><div class="arrows"><button class="circ" id="lbP" aria-label="Foto anterior">‹</button><button class="circ" id="lbN" aria-label="Próxima foto">›</button></div></div><div class="track" id="track"></div><div class="thumbs" id="thumbs"></div></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const FOTOS=[["praia-por-do-sol","Pôr do sol na praia"],["sala","Sala de estar"],["cozinha","Cozinha com mesa de jantar"],["quarto-casal","Quarto de casal"],["churrasqueira","Área da churrasqueira"],["quarto-casal-solteiro","Quarto com cama de casal e de solteiro"],["quarto-beliches","Quarto com beliches"],["banheiro-suite","Banheiro da suíte"],["banheiro-terreo","Banheiro do térreo, perto da cozinha"],["banheiro","Banheiro"],["praia-entardecer","Fim de tarde na praia"]];
+const KIT=[{id:"kitnet-1",nome:"Kitnet 1",cap:2,med:"3 x 3,5 m",planta:"planta-kitnet-a"},{id:"kitnet-2",nome:"Kitnet 2",cap:2,med:"3,5 x 3,5 m",planta:"planta-kitnet-b"},{id:"kitnet-3",nome:"Kitnet 3",cap:4,med:"6,5 x 3,5 m",planta:"planta-kitnet-4"}];
+/* router */
+let pending=null;
+function route(){
+ const h=location.hash.slice(1)||"inicio",k=KIT.find(x=>x.id===h);
+ const v=k?"kitnet":(["reservar","passeios"].includes(h)?h:"inicio");
+ if(k)$("kitnet").innerHTML='<div class="wrap bk-top"><div class="crumb"><a href="#inicio">Início</a> / '+esc(k.nome)+'</div><div class="bk-title"><div><h1>'+esc(k.nome)+' para até '+k.cap+' pessoas</h1><div class="facts"><span>'+(k.cap===2?"1 cama queen":"1 cama queen e 1 de solteiro")+'</span><span>Cozinha compacta</span><span>Banheiro com box</span><span>'+esc(k.med)+'</span></div></div><span class="pill" style="background:var(--sun);color:#0f1c17">Em breve, 2027</span></div><div class="kgrid"><div><img src="recanto-do-indaia/'+k.id+'-3d.jpg" alt="Projeto 3D da '+esc(k.nome)+'"><span class="tagx">Projeto 3D</span></div><div class="plan"><img src="recanto-do-indaia/'+k.planta+'.jpg" alt="Planta baixa"></div></div><p class="soft" style="padding:28px 0 96px">Página pronta e escondida: não aparece no menu até a abertura.</p></div>';
+ document.querySelectorAll("[data-view]").forEach(el=>el.classList.toggle("on",el.dataset.view===v));
+ document.body.classList.toggle("home",v==="inicio");document.body.classList.toggle("bkp",v==="reservar");
+ navSolid();
+ if(pending){const el=$(pending);pending=null;if(el)requestAnimationFrame(()=>el.scrollIntoView({behavior:"smooth"}))}else window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(!a)return;pending=a.dataset.go;const want=a.getAttribute("href"),cur=location.hash||"#inicio";if(want===cur){e.preventDefault();route()}});
+window.addEventListener("hashchange",route);
+const nav=$("nav"),navSolid=()=>nav.classList.toggle("solid",window.scrollY>40||!document.body.classList.contains("home"));
+window.addEventListener("scroll",navSolid,{passive:true});
+/* gallery */
+const ct=$("ctrack");
+ct.innerHTML=FOTOS.map((f,i)=>'<button data-i="'+i+'" aria-label="Ampliar: '+f[1]+'"><img src="recanto-do-indaia/'+f[0]+'.jpg" alt="'+f[1]+'"'+(i?' loading="lazy"':'')+'></button>').join("");
+$("dots").innerHTML=FOTOS.map((f,i)=>'<button data-d="'+i+'" aria-label="Foto '+(i+1)+' de '+FOTOS.length+'"></button>').join("");
+let ci=0,timer=null;
+const cmark=i=>{ci=i;$("ccap").textContent=FOTOS[i][1];[...$("dots").children].forEach((b,j)=>b.classList.toggle("on",j===i))};
+const cgo=i=>{i=(i+FOTOS.length)%FOTOS.length;ct.scrollTo({left:i*ct.clientWidth,behavior:"smooth"});cmark(i)};
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const play=()=>{clearInterval(timer);if(!rm)timer=setInterval(()=>{if(document.body.classList.contains("bkp")&&!lb.classList.contains("on"))cgo(ci+1)},5000)};
+$("cPrev").onclick=()=>{cgo(ci-1);play()};$("cNext").onclick=()=>{cgo(ci+1);play()};
+$("dots").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cgo(+b.dataset.d);play()}});
+let cs;ct.addEventListener("scroll",()=>{clearTimeout(cs);cs=setTimeout(()=>{const i=Math.round(ct.scrollLeft/ct.clientWidth);if(i!==ci)cmark(i)},80)},{passive:true});
+$("galeria").addEventListener("mouseenter",()=>clearInterval(timer));$("galeria").addEventListener("mouseleave",play);
+cmark(0);play();
+$("masonry").innerHTML=FOTOS.map((f,i)=>'<button data-i="'+i+'"><img src="recanto-do-indaia/'+f[0]+'.jpg" alt="'+f[1]+'" loading="lazy"><span>'+f[1]+'</span></button>').join("");
+$("track").innerHTML=FOTOS.map(f=>'<figure><img src="recanto-do-indaia/'+f[0]+'.jpg" alt="'+f[1]+'" loading="lazy"></figure>').join("");
+$("thumbs").innerHTML=FOTOS.map((f,i)=>'<button data-i="'+i+'" aria-label="'+f[1]+'"><img src="recanto-do-indaia/'+f[0]+'.jpg" alt="" loading="lazy"></button>').join("");
+const all=$("all"),lb=$("lb"),track=$("track");let cur=0;
+const mark=i=>{cur=i;$("lbC").textContent=FOTOS[i][1]+" · "+(i+1)+"/"+FOTOS.length;[...$("thumbs").children].forEach((b,j)=>b.classList.toggle("on",j===i));$("thumbs").children[i].scrollIntoView({block:"nearest",inline:"center"})};
+const go=(i,smooth)=>{i=(i+FOTOS.length)%FOTOS.length;track.scrollTo({left:i*track.clientWidth,behavior:smooth?"smooth":"auto"});mark(i)};
+const openLb=i=>{lb.classList.add("on");document.body.style.overflow="hidden";requestAnimationFrame(()=>go(i,false));$("lbX").focus()};
+const closeLb=()=>{lb.classList.remove("on");if(!all.classList.contains("on"))document.body.style.overflow=""};
+ct.addEventListener("click",e=>{const b=e.target.closest("button");if(b)openLb(+b.dataset.i)});
+$("masonry").addEventListener("click",e=>{const b=e.target.closest("button");if(b)openLb(+b.dataset.i)});
+$("thumbs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)go(+b.dataset.i,true)});
+$("openAll").onclick=()=>{all.classList.add("on");document.body.style.overflow="hidden";all.scrollTop=0;$("allX").focus()};
+$("allX").onclick=()=>{all.classList.remove("on");document.body.style.overflow=""};
+$("lbX").onclick=closeLb;$("lbP").onclick=()=>go(cur-1,true);$("lbN").onclick=()=>go(cur+1,true);
+let st;track.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur)mark(i)},80)},{passive:true});
+/* booking -> Airbnb */
+const WA="https://wa.me/5511966203733",AB="https://www.airbnb.com.br/rooms/1810973436782181208",MIN=2;
+const today=new Date();today.setHours(0,0,0,0);
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const parse=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const opts=Array.from({length:13},(_,i)=>'<option value="'+(i+1)+'"'+(i===1?' selected':'')+'>'+(i+1)+' hóspede'+(i?'s':'')+'</option>').join("");
+$("guests").innerHTML=opts;$("sG").innerHTML=opts;
+["sIn","bIn"].forEach(id=>$(id).min=iso(today));["sOut","bOut"].forEach(id=>$(id).min=iso(add(today,MIN)));
+const say=(t)=>{$("msg").textContent=t;$("msg").style.color="var(--clay)"};
+function link(){
+ const a=$("bIn").value,b=$("bOut").value,q=new URLSearchParams();
+ if(a&&b&&Math.round((parse(b)-parse(a))/864e5)<MIN)say("A estadia mínima é de "+MIN+" noites.");else $("msg").textContent="";
+ if(a)q.set("check_in",a);if(b)q.set("check_out",b);q.set("adults",$("guests").value);
+ $("abLink").href=AB+"?"+q.toString();
+ const f=x=>x?parse(x).toLocaleDateString("pt-BR"):"";
+ const t="Olá! Quero reservar o Recanto do Indaiá"+(a?", entrada "+f(a):"")+(b?", saída "+f(b):"")+", "+$("guests").value+" hóspede"+($("guests").value>1?"s":"")+".";
+ $("waLink").href=WA+"?text="+encodeURIComponent(t);
+}
+const sync=(a,b)=>{$(b).min=$(a).value?iso(add(parse($(a).value),MIN)):iso(add(today,MIN));if($(b).value&&$(b).value<$(b).min)$(b).value=$(b).min};
+$("sIn").addEventListener("change",()=>sync("sIn","sOut"));$("bIn").addEventListener("change",()=>{sync("bIn","bOut");link()});
+$("search").addEventListener("submit",e=>{e.preventDefault();["bIn","bOut"].forEach((id,k)=>{const v=$(k?"sOut":"sIn").value;$(id).type=v?"date":"text";$(id).value=v});$("guests").value=$("sG").value;sync("bIn","bOut");link();pending="book";location.hash="reservar"});
+$("bform").addEventListener("submit",e=>{e.preventDefault();$("waLink").click()});
+["bIn","bOut","guests"].forEach(id=>$(id).addEventListener("change",link));link();
+document.addEventListener("keydown",e=>{
+ if(lb.classList.contains("on")){if(e.key==="ArrowLeft")go(cur-1,true);if(e.key==="ArrowRight")go(cur+1,true);if(e.key==="Escape")closeLb();return}
+ if(e.key==="Escape"){all.classList.remove("on");document.body.style.overflow=""}
+});
+document.querySelectorAll(".dt").forEach(el=>{
+ el.addEventListener("focus",()=>{if(el.type!=="date"){el.type="date";try{el.showPicker()}catch(_){}}});
+ el.addEventListener("click",()=>{try{el.showPicker()}catch(_){}});
+ el.addEventListener("blur",()=>{if(!el.value)el.type="text"});
+});
+/* carrossel da hospedagem: 2 s */
+{const t=$("c2track"),F=FOTOS;let k=0,tm=null;
+t.innerHTML=F.map((f,i)=>'<div><img src="recanto-do-indaia/'+f[0]+'.jpg" alt="'+f[1]+'" loading="lazy"></div>').join("");
+$("c2dots").innerHTML=F.map((f,i)=>'<button data-d="'+i+'" aria-label="Foto '+(i+1)+' de '+F.length+'"></button>').join("");
+const mk=i=>{k=i;$("c2cap").textContent=F[i][1];[...$("c2dots").children].forEach((b,j)=>b.classList.toggle("on",j===i))};
+const g=i=>{i=(i+F.length)%F.length;t.scrollTo({left:i*t.clientWidth,behavior:"smooth"});mk(i)};
+const pl=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>{if(document.body.classList.contains("home"))g(k+1)},2000)};
+$("c2Prev").onclick=()=>{g(k-1);pl()};$("c2Next").onclick=()=>{g(k+1);pl()};
+$("c2dots").addEventListener("click",e=>{const b=e.target.closest("button");if(b){g(+b.dataset.d);pl()}});
+let sc;t.addEventListener("scroll",()=>{clearTimeout(sc);sc=setTimeout(()=>{const i=Math.round(t.scrollLeft/t.clientWidth);if(i!==k)mk(i)},80)},{passive:true});
+$("car2").addEventListener("mouseenter",()=>clearInterval(tm));$("car2").addEventListener("mouseleave",pl);
+mk(0);pl();}
+route();
+}
+</script>
+</body>
+</html>
