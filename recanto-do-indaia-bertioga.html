@@ -391,6 +391,8 @@ label:not(.has) .dt::-webkit-datetime-edit{color:transparent}
 .dph{position:absolute;left:18px;bottom:10px;font-weight:700;font-size:16px;color:var(--soft);pointer-events:none;z-index:0}
 .dates .dph{left:14px;bottom:12px}
 label.has .dph{display:none}
+.dph{white-space:nowrap;right:10px;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:420px){.dph{font-size:14px}}
 label:not(.has) .dt::-webkit-calendar-picker-indicator{opacity:0}
 /* página de reserva com outra cor */
 body.bkp{background-color:light-dark(#E4EAF4,#0f1726)}
@@ -404,6 +406,10 @@ body.bkp .bk-title h1{color:var(--sea2)}
 @media(prefers-reduced-motion:reduce){.marquee div,.harch .sunb::before{animation:none}}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.harch{width:min(86%,420px);order:-1}.hero{padding-top:104px}}
 @media(max-width:600px){.logo img{width:56px;height:56px}.logo span{font-size:18px}nav .wrap{min-height:80px}.search{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.search label:nth-child(3){grid-column:1/-1}.harch .stamp{width:100px;height:100px;font-size:13px;left:-10px}.harch .stamp b{font-size:26px}.marquee{font-size:17px}}
+.bkhero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:40px;align-items:start;margin-top:24px}
+.bkhero .car{margin-top:0}.bkhero .ctrack{height:clamp(300px,38vw,500px)}
+.bkhero .card{position:sticky;top:110px}
+@media(max-width:1000px){.bkhero{grid-template-columns:minmax(0,1fr);gap:32px}.bkhero .ctrack{height:clamp(260px,62vw,480px)}.bkhero .card{position:static}}
 </style>
 </head>
 <body class="home">
@@ -531,7 +537,19 @@ body.bkp .bk-title h1{color:var(--sea2)}
  <div class="wrap bk-top">
   <div class="crumb"><a href="#inicio">Início</a> / Reservar a casa</div>
   <div class="bk-title"><div><h1>Casa Recanto do Indaiá</h1><div class="facts"><span>Bertioga, SP</span><span>13 hóspedes</span><span>3 quartos</span><span>11 camas</span><span>3 banheiros</span></div></div><span class="pill"><i></i>Disponível para reserva</span></div>
-  <div class="car" id="galeria" aria-roledescription="carrossel" aria-label="Fotos da casa"><div class="ctrack" id="ctrack"></div><button class="carr prev" id="cPrev" aria-label="Foto anterior">‹</button><button class="carr next" id="cNext" aria-label="Próxima foto">›</button><div class="ccap" id="ccap"></div><div class="dots" id="dots"></div><button class="allbtn" id="openAll"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" fill="currentColor"/></svg>Ver todas</button></div>
+  <div class="bkhero"><div class="car" id="galeria" aria-roledescription="carrossel" aria-label="Fotos da casa"><div class="ctrack" id="ctrack"></div><button class="carr prev" id="cPrev" aria-label="Foto anterior">‹</button><button class="carr next" id="cNext" aria-label="Próxima foto">›</button><div class="ccap" id="ccap"></div><div class="dots" id="dots"></div><button class="allbtn" id="openAll"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" fill="currentColor"/></svg>Ver todas</button></div>
+  <aside class="card" id="book" aria-label="Sua reserva">
+   <h3 style="font-size:24px;font-weight:800">Escolha suas datas</h3>
+   <form id="bform">
+   <div class="dates"><label style="padding:12px 14px;display:block"><small>ENTRADA</small><span class="dph">Selecione a data</span><input type="date" id="bIn" class="dt" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label><label style="padding:12px 14px;display:block;border-left:1px solid var(--line)"><small>SAÍDA</small><span class="dph">Selecione a data</span><input type="date" id="bOut" class="dt" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label></div>
+   <label class="f" for="guests">Hóspedes</label><select id="guests"></select>
+   <div class="msg" id="msg" role="status"></div>
+   <a class="btn wa" id="waLink" href="https://wa.me/5511966203733" target="_blank" rel="noopener" style="width:100%;margin-top:8px"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.300.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Reservar pelo WhatsApp</a>
+   </form>
+   <a class="btn ab" id="abLink" href="https://www.airbnb.com.br/rooms/1810973436782181208" target="_blank" rel="noopener" style="width:100%;margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15c-2-3-4-6-4-8a4 4 0 0 1 8 0c0 2-2 5-4 8zm0 0c-2 3-4 5-6 5a3 3 0 0 1-2-5l6-11M12 15c2 3 4 5 6 5a3 3 0 0 0 2-5l-6-11"/></svg>Reservar pelo Airbnb</a>
+   <p class="note">A mensagem do WhatsApp já vai com as datas e o número de hóspedes.</p>
+  </aside>
+  </div>
  </div>
  <div class="wrap bk">
   <div>
@@ -571,17 +589,6 @@ body.bkp .bk-title h1{color:var(--sea2)}
     <details><summary>Posso levar meu pet?</summary><p>Sim, pets são bem-vindos.</p></details>
    </section>
   </div>
-  <aside class="card" id="book" aria-label="Sua reserva">
-   <h3 style="font-size:24px;font-weight:800">Escolha suas datas</h3>
-   <form id="bform">
-   <div class="dates"><label style="padding:12px 14px;display:block"><small>ENTRADA</small><span class="dph">Selecione a data</span><input type="date" id="bIn" class="dt" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label><label style="padding:12px 14px;display:block;border-left:1px solid var(--line)"><small>SAÍDA</small><span class="dph">Selecione a data</span><input type="date" id="bOut" class="dt" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label></div>
-   <label class="f" for="guests">Hóspedes</label><select id="guests"></select>
-   <div class="msg" id="msg" role="status"></div>
-   <a class="btn wa" id="waLink" href="https://wa.me/5511966203733" target="_blank" rel="noopener" style="width:100%;margin-top:8px"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.300.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Reservar pelo WhatsApp</a>
-   </form>
-   <a class="btn ab" id="abLink" href="https://www.airbnb.com.br/rooms/1810973436782181208" target="_blank" rel="noopener" style="width:100%;margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15c-2-3-4-6-4-8a4 4 0 0 1 8 0c0 2-2 5-4 8zm0 0c-2 3-4 5-6 5a3 3 0 0 1-2-5l6-11M12 15c2 3 4 5 6 5a3 3 0 0 0 2-5l-6-11"/></svg>Reservar pelo Airbnb</a>
-   <p class="note">A mensagem do WhatsApp já vai com as datas e o número de hóspedes.</p>
-  </aside>
  </div>
 </div>
 
@@ -628,7 +635,7 @@ body.bkp .bk-title h1{color:var(--sea2)}
 {
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const FOTOS=[["praia-por-do-sol","Pôr do sol na praia"],["sala","Sala de estar"],["cozinha","Cozinha com mesa de jantar"],["varanda","Varanda"],["quarto-casal","Suíte com cama king"],["churrasqueira","Área da churrasqueira"],["quarto-casal-solteiro","Quarto com cama de casal e de solteiro"],["quarto-beliches","Quarto com beliches"],["banheiro-suite","Banheiro da suíte"],["banheiro-terreo","Banheiro do térreo, perto da cozinha"],["banheiro","Banheiro"],["praia-entardecer","Fim de tarde na praia"]];
+const FOTOS=[["praia-por-do-sol","Pôr do sol na praia"],["sala","Sala de estar"],["cozinha","Cozinha com mesa de jantar"],["varanda","Varanda"],["fachada","Garagem e entrada da casa"],["quarto-casal","Suíte com cama king"],["churrasqueira","Área da churrasqueira"],["quarto-casal-solteiro","Quarto com cama de casal e de solteiro"],["quarto-beliches","Quarto com beliches"],["banheiro-suite","Banheiro da suíte"],["banheiro-terreo","Banheiro do térreo, perto da cozinha"],["banheiro","Banheiro"],["praia-entardecer","Fim de tarde na praia"]];
 const KIT=[{id:"kitnet-1",nome:"Kitnet 1",cap:2,med:"3 x 3,5 m",planta:"planta-kitnet-a"},{id:"kitnet-2",nome:"Kitnet 2",cap:2,med:"3,5 x 3,5 m",planta:"planta-kitnet-b"},{id:"kitnet-3",nome:"Kitnet 3",cap:4,med:"6,5 x 3,5 m",planta:"planta-kitnet-4"}];
 /* router */
 let pending=null;
