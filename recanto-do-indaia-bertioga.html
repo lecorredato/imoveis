@@ -366,7 +366,7 @@ footer .logo img{box-shadow:0 0 0 3px var(--sun)}
 .locg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .mapbox{position:relative;border-radius:28px;overflow:hidden;border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--sun);aspect-ratio:600/440}
 .mapbox svg{display:block;width:100%;height:100%}
-.ml{position:absolute;transform:translateY(-50%);background:var(--card);color:#1D2633;border:1.5px solid #1D2633;border-radius:99px;padding:4px 10px;font:700 14px "DM Sans",sans-serif;white-space:nowrap}
+.ml{position:absolute;transform:translateY(-50%);background:#FBF6EC;color:#1D2633;border:1.5px solid #1D2633;border-radius:99px;padding:4px 10px;font:700 14px "DM Sans",sans-serif;white-space:nowrap}
 .ml.s{font-weight:600;font-size:13px;background:#F4ECDD}
 .ml.sea{background:#F2B134}
 :root[data-theme=dark] .ml{background:#F4ECDD}
@@ -384,6 +384,23 @@ footer .logo img{box-shadow:0 0 0 3px var(--sun)}
 .tours .todo{border-style:dashed}
 @media(max-width:900px){.locg{grid-template-columns:minmax(0,1fr)}.tours{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.near{grid-template-columns:minmax(0,1fr)}.ml{font-size:11px;padding:3px 7px}.ml.s{font-size:10px}}
+label:has(.dt){position:relative}
+.dt{min-height:24px;position:relative;z-index:1;background:transparent}
+label:not(.has) .dt{color:transparent}
+label:not(.has) .dt::-webkit-datetime-edit{color:transparent}
+.dph{position:absolute;left:18px;bottom:10px;font-weight:700;font-size:16px;color:var(--soft);pointer-events:none;z-index:0}
+.dates .dph{left:14px;bottom:12px}
+label.has .dph{display:none}
+label:not(.has) .dt::-webkit-calendar-picker-indicator{opacity:0}
+/* página de reserva com outra cor */
+body.bkp{background-color:light-dark(#E4EAF4,#0f1726)}
+body.bkp nav,body.bkp nav.solid{background:var(--sea);color:#F4ECDD;box-shadow:none}
+body.bkp nav .menu .btn{background:var(--sun)!important;color:#1D2633!important}
+body.bkp .bk-top{position:relative}
+body.bkp .bk-title h1{color:var(--sea2)}
+[data-view].on{animation:pin .45s ease both}
+@keyframes pin{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){[data-view].on{animation:none}}
 @media(prefers-reduced-motion:reduce){.marquee div,.harch .sunb::before{animation:none}}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.harch{width:min(86%,420px);order:-1}.hero{padding-top:104px}}
 @media(max-width:600px){.logo img{width:56px;height:56px}.logo span{font-size:18px}nav .wrap{min-height:80px}.search{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.search label:nth-child(3){grid-column:1/-1}.harch .stamp{width:100px;height:100px;font-size:13px;left:-10px}.harch .stamp b{font-size:26px}.marquee{font-size:17px}}
@@ -405,8 +422,8 @@ footer .logo img{box-shadow:0 0 0 3px var(--sun)}
     <h1>Seu refúgio na Praia do Indaiá</h1>
     <p class="sub">Casa inteira para até 13 pessoas, em frente a uma reserva natural. Sol, mar e churrasco com quem você gosta.</p>
     <form class="search" id="search" style="margin-top:28px">
-     <label><small>Entrada</small><input type="text" id="sIn" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off"></label>
-     <label><small>Saída</small><input type="text" id="sOut" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off"></label>
+     <label><small>Entrada</small><span class="dph">Selecione a data</span><input type="date" id="sIn" class="dt" autocomplete="off"></label>
+     <label><small>Saída</small><span class="dph">Selecione a data</span><input type="date" id="sOut" class="dt" autocomplete="off"></label>
      <label><small>Hóspedes</small><select id="sG"></select></label>
      <button class="btn sun" type="submit">Ver disponibilidade</button>
     </form>
@@ -557,7 +574,7 @@ footer .logo img{box-shadow:0 0 0 3px var(--sun)}
   <aside class="card" id="book" aria-label="Sua reserva">
    <h3 style="font-size:24px;font-weight:800">Escolha suas datas</h3>
    <form id="bform">
-   <div class="dates"><label style="padding:12px 14px;display:block"><small>ENTRADA</small><input type="text" id="bIn" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label><label style="padding:12px 14px;display:block;border-left:1px solid var(--line)"><small>SAÍDA</small><input type="text" id="bOut" class="dt" placeholder="Selecione a data" inputmode="none" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label></div>
+   <div class="dates"><label style="padding:12px 14px;display:block"><small>ENTRADA</small><span class="dph">Selecione a data</span><input type="date" id="bIn" class="dt" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label><label style="padding:12px 14px;display:block;border-left:1px solid var(--line)"><small>SAÍDA</small><span class="dph">Selecione a data</span><input type="date" id="bOut" class="dt" autocomplete="off" style="all:unset;font-weight:700;width:100%"></label></div>
    <label class="f" for="guests">Hóspedes</label><select id="guests"></select>
    <div class="msg" id="msg" role="status"></div>
    <a class="btn wa" id="waLink" href="https://wa.me/5511966203733" target="_blank" rel="noopener" style="width:100%;margin-top:8px"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.300.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Reservar pelo WhatsApp</a>
@@ -611,7 +628,7 @@ footer .logo img{box-shadow:0 0 0 3px var(--sun)}
 {
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const FOTOS=[["praia-por-do-sol","Pôr do sol na praia"],["sala","Sala de estar"],["cozinha","Cozinha com mesa de jantar"],["quarto-casal","Quarto de casal"],["churrasqueira","Área da churrasqueira"],["quarto-casal-solteiro","Quarto com cama de casal e de solteiro"],["quarto-beliches","Quarto com beliches"],["banheiro-suite","Banheiro da suíte"],["banheiro-terreo","Banheiro do térreo, perto da cozinha"],["banheiro","Banheiro"],["praia-entardecer","Fim de tarde na praia"]];
+const FOTOS=[["praia-por-do-sol","Pôr do sol na praia"],["sala","Sala de estar"],["cozinha","Cozinha com mesa de jantar"],["varanda","Varanda"],["quarto-casal","Suíte com cama king"],["churrasqueira","Área da churrasqueira"],["quarto-casal-solteiro","Quarto com cama de casal e de solteiro"],["quarto-beliches","Quarto com beliches"],["banheiro-suite","Banheiro da suíte"],["banheiro-terreo","Banheiro do térreo, perto da cozinha"],["banheiro","Banheiro"],["praia-entardecer","Fim de tarde na praia"]];
 const KIT=[{id:"kitnet-1",nome:"Kitnet 1",cap:2,med:"3 x 3,5 m",planta:"planta-kitnet-a"},{id:"kitnet-2",nome:"Kitnet 2",cap:2,med:"3,5 x 3,5 m",planta:"planta-kitnet-b"},{id:"kitnet-3",nome:"Kitnet 3",cap:4,med:"6,5 x 3,5 m",planta:"planta-kitnet-4"}];
 /* router */
 let pending=null;
@@ -639,7 +656,7 @@ const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const play=()=>{clearInterval(timer);if(!rm)timer=setInterval(()=>{if(document.body.classList.contains("bkp")&&!lb.classList.contains("on"))cgo(ci+1)},5000)};
 $("cPrev").onclick=()=>{cgo(ci-1);play()};$("cNext").onclick=()=>{cgo(ci+1);play()};
 $("dots").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cgo(+b.dataset.d);play()}});
-let cs;ct.addEventListener("scroll",()=>{clearTimeout(cs);cs=setTimeout(()=>{const i=Math.round(ct.scrollLeft/ct.clientWidth);if(i!==ci)cmark(i)},80)},{passive:true});
+let cs;ct.addEventListener("scroll",()=>{clearTimeout(cs);cs=setTimeout(()=>{if(!ct.clientWidth)return;const i=Math.round(ct.scrollLeft/ct.clientWidth);if(i!==ci)cmark(i)},80)},{passive:true});
 $("galeria").addEventListener("mouseenter",()=>clearInterval(timer));$("galeria").addEventListener("mouseleave",play);
 cmark(0);play();
 $("masonry").innerHTML=FOTOS.map((f,i)=>'<button data-i="'+i+'"><img src="imagens/'+f[0]+'.jpg" alt="'+f[1]+'" loading="lazy"><span>'+f[1]+'</span></button>').join("");
@@ -656,7 +673,7 @@ $("thumbs").addEventListener("click",e=>{const b=e.target.closest("button");if(b
 $("openAll").onclick=()=>{all.classList.add("on");document.body.style.overflow="hidden";all.scrollTop=0;$("allX").focus()};
 $("allX").onclick=()=>{all.classList.remove("on");document.body.style.overflow=""};
 $("lbX").onclick=closeLb;$("lbP").onclick=()=>go(cur-1,true);$("lbN").onclick=()=>go(cur+1,true);
-let st;track.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur)mark(i)},80)},{passive:true});
+let st;track.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{if(!track.clientWidth)return;const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur)mark(i)},80)},{passive:true});
 /* booking -> Airbnb */
 const WA="https://wa.me/5511966203733",AB="https://www.airbnb.com.br/rooms/1810973436782181208",MIN=2;
 const today=new Date();today.setHours(0,0,0,0);
@@ -675,21 +692,23 @@ function link(){
  const f=x=>x?parse(x).toLocaleDateString("pt-BR"):"";
  const t="Olá! Quero reservar o Recanto do Indaiá"+(a?", entrada "+f(a):"")+(b?", saída "+f(b):"")+", "+$("guests").value+" hóspede"+($("guests").value>1?"s":"")+".";
  $("waLink").href=WA+"?text="+encodeURIComponent(t);
+ if($("waf"))$("waf").href=$("waLink").href;
 }
 const sync=(a,b)=>{$(b).min=$(a).value?iso(add(parse($(a).value),MIN)):iso(add(today,MIN));if($(b).value&&$(b).value<$(b).min)$(b).value=$(b).min};
-$("sIn").addEventListener("change",()=>sync("sIn","sOut"));$("bIn").addEventListener("change",()=>{sync("bIn","bOut");link()});
-$("search").addEventListener("submit",e=>{e.preventDefault();["bIn","bOut"].forEach((id,k)=>{const v=$(k?"sOut":"sIn").value;$(id).type=v?"date":"text";$(id).value=v});$("guests").value=$("sG").value;sync("bIn","bOut");link();pending="book";location.hash="reservar"});
+$("sIn").addEventListener("change",()=>{sync("sIn","sOut");dtSync()});$("bIn").addEventListener("change",()=>{sync("bIn","bOut");link();dtSync()});
+$("search").addEventListener("submit",e=>{e.preventDefault();$("bIn").value=$("sIn").value;$("bOut").value=$("sOut").value;$("guests").value=$("sG").value;sync("bIn","bOut");link();dtSync();pending="book";location.hash="reservar"});
 $("bform").addEventListener("submit",e=>{e.preventDefault();$("waLink").click()});
-["bIn","bOut","guests"].forEach(id=>$(id).addEventListener("change",link));link();
+["bIn","bOut","guests"].forEach(id=>{$(id).addEventListener("change",link);$(id).addEventListener("input",link)});link();
 document.addEventListener("keydown",e=>{
  if(lb.classList.contains("on")){if(e.key==="ArrowLeft")go(cur-1,true);if(e.key==="ArrowRight")go(cur+1,true);if(e.key==="Escape")closeLb();return}
  if(e.key==="Escape"){all.classList.remove("on");document.body.style.overflow=""}
 });
+const dtSync=()=>document.querySelectorAll(".dt").forEach(el=>el.closest("label").classList.toggle("has",!!el.value));
 document.querySelectorAll(".dt").forEach(el=>{
- el.addEventListener("focus",()=>{if(el.type!=="date"){el.type="date";try{el.showPicker()}catch(_){}}});
- el.addEventListener("click",()=>{try{el.showPicker()}catch(_){}});
- el.addEventListener("blur",()=>{if(!el.value)el.type="text"});
+ ["input","change"].forEach(ev=>el.addEventListener(ev,dtSync));
+ el.addEventListener("click",e=>{try{el.showPicker()}catch(_){}});
 });
+dtSync();
 /* carrossel da hospedagem: 2 s */
 {const t=$("c2track"),F=FOTOS;let k=0,tm=null;
 t.innerHTML=F.map((f,i)=>'<div><img src="imagens/'+f[0]+'.jpg" alt="'+f[1]+'" loading="lazy"></div>').join("");
@@ -699,7 +718,7 @@ const g=i=>{i=(i+F.length)%F.length;t.scrollTo({left:i*t.clientWidth,behavior:"s
 const pl=()=>{clearInterval(tm);if(!rm)tm=setInterval(()=>{if(document.body.classList.contains("home"))g(k+1)},2000)};
 $("c2Prev").onclick=()=>{g(k-1);pl()};$("c2Next").onclick=()=>{g(k+1);pl()};
 $("c2dots").addEventListener("click",e=>{const b=e.target.closest("button");if(b){g(+b.dataset.d);pl()}});
-let sc;t.addEventListener("scroll",()=>{clearTimeout(sc);sc=setTimeout(()=>{const i=Math.round(t.scrollLeft/t.clientWidth);if(i!==k)mk(i)},80)},{passive:true});
+let sc;t.addEventListener("scroll",()=>{clearTimeout(sc);sc=setTimeout(()=>{if(!t.clientWidth)return;const i=Math.round(t.scrollLeft/t.clientWidth);if(i!==k)mk(i)},80)},{passive:true});
 $("car2").addEventListener("mouseenter",()=>clearInterval(tm));$("car2").addEventListener("mouseleave",pl);
 mk(0);pl();}
 route();
