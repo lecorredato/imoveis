@@ -432,6 +432,9 @@ body.bkp .bk-title h1{color:var(--sea2)}
 .dp-g i{font-style:normal;text-align:center;font-size:12px;color:var(--soft);padding:4px 0}
 .dp-g button{all:unset;cursor:pointer;text-align:center;height:40px;line-height:40px;font-size:15px;font-weight:600;border-radius:12px}
 .dp-g button:hover:not(:disabled){outline:1.5px solid var(--ink)}
+.dp-hint.warn{color:#C2392D;font-weight:700}
+.dp-g button.sa.hv{background:#23407A;color:#fff;border-radius:12px 0 0 12px}
+.dp-g button.mn{cursor:default}.dp-g button.mn:hover{outline:0}
 .dp-g button.td{text-decoration:underline}
 .dp-g button.off{color:var(--soft);opacity:.35;text-decoration:line-through;cursor:default}
 .dp-g button.in{background:light-dark(#dfe6f3,#26324a);border-radius:0}
@@ -454,6 +457,33 @@ body.bkp .bk-title h1{color:var(--sea2)}
 .dates .dtb.has{color:var(--ink)}.dates .dtb:not(.has){color:var(--soft);font-size:14px}
 .band{padding-block:clamp(40px,5vw,72px)}
 @media(min-width:1001px) and (max-height:900px){.band{padding-block:48px}.bkhero .ctrack{height:min(440px,calc(100vh - 290px))}}
+.gmap{background:#EADFCB}
+.gmap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1}
+.gmap-fb{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:6px;color:#1D2633;padding:24px}
+.gmap-fb b{font:700 20px Fraunces,serif}
+@media(min-width:1001px) and (max-height:950px){
+nav .wrap{min-height:76px}.logo img{width:58px;height:58px}.logo span{font-size:20px}
+.hero{padding-top:84px}.hero h1{font-size:clamp(40px,4.6vw,62px)}.hero p.sub{font-size:17px;margin-top:12px}
+.harch{width:min(100%,calc((100vh - 170px)*.8))}.harch .stamp{width:104px;height:104px;font-size:13px}.harch .stamp b{font-size:26px}
+h2{font-size:clamp(28px,3vw,40px)}
+.band{padding-block:40px}
+.beach figure{min-height:340px}
+.opt .pics.car2{min-height:340px}
+.why div{padding:22px}.why svg{margin-bottom:10px}
+.near{margin-top:14px;gap:10px}.near div{padding:12px 14px}.near p{font-size:14px}
+.bkhero .card{padding:20px}
+.beach .grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.spots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.spots>div{padding:14px 16px}
+.spots>div:first-child{grid-column:1/-1}
+.spots h3{font-size:19px}.spots p{font-size:14px}
+.locg{align-items:start}.locg .mapbox{aspect-ratio:auto;height:min(520px,calc(100vh - 160px))}
+.near h3 br{display:none}
+.near div{padding:10px 14px}.near p{font-size:13px;line-height:1.4}.near b{margin-bottom:4px}
+#localizacao .btn{margin-top:14px!important}
+.opt .body{padding:28px 32px;gap:10px}
+.near h3{font-size:17px}
+}
 </style>
 </head>
 <body class="home">
@@ -513,37 +543,9 @@ body.bkp .bk-title h1{color:var(--sea2)}
 
 <section class="band" id="localizacao">
   <div class="wrap locg">
-   <div class="mapbox">
-    <svg viewBox="0 0 600 440" role="img" aria-label="Mapa ilustrativo: a casa fica na mesma rua do reservatório da Sabesp, em frente a uma reserva natural, a 800 metros da Praia do Indaiá, entre o centro de Bertioga e a Riviera de São Lourenço">
-     <rect width="600" height="440" fill="#EADFCB"/>
-     <path d="M0 0H600V58C520 74 430 50 340 66S150 52 0 70Z" fill="#7f9e76"/>
-     <path d="M0 0H600V34C500 48 420 26 320 42S120 30 0 46Z" fill="#6a8a62"/>
-     <path d="M0 96C150 88 300 100 450 90S560 86 600 88" stroke="#b9ab92" stroke-width="22" fill="none"/>
-     <path d="M0 96C150 88 300 100 450 90S560 86 600 88" stroke="#F4ECDD" stroke-width="2" stroke-dasharray="12 10" fill="none"/>
-     <g fill="#e2d4bb"><rect x="30" y="122" width="110" height="70" rx="6"/><rect x="30" y="206" width="110" height="80" rx="6"/><rect x="156" y="122" width="118" height="70" rx="6"/><rect x="156" y="206" width="118" height="80" rx="6"/><rect x="326" y="240" width="110" height="46" rx="6"/><rect x="452" y="122" width="120" height="70" rx="6"/><rect x="452" y="206" width="120" height="80" rx="6"/></g>
-     <path d="M326 122H436V226H326Z" fill="#8fae86" opacity=".9"/>
-     <g fill="#6f9466"><circle cx="350" cy="140" r="11"/><circle cx="378" cy="152" r="13"/><circle cx="410" cy="138" r="10"/><circle cx="356" cy="176" r="12"/><circle cx="420" cy="170" r="12"/><circle cx="392" cy="200" r="11"/><circle cx="345" cy="208" r="9"/></g>
-     <path d="M300 106V318" stroke="#F4ECDD" stroke-width="16"/>
-     <path d="M0 200H600" stroke="#F4ECDD" stroke-width="9" opacity=".8"/>
-     <path d="M148 106V318M444 106V318" stroke="#F4ECDD" stroke-width="9" opacity=".8"/>
-     <path d="M0 318H600" stroke="#F4ECDD" stroke-width="14"/>
-     <path d="M0 326H600V352C500 346 400 356 300 350S100 346 0 352Z" fill="#f1e2b8"/>
-     <path d="M0 352C100 346 200 356 300 350S500 346 600 352V440H0Z" fill="#23407A"/>
-     <path d="M0 352C100 346 200 356 300 350S500 346 600 352" stroke="#F4ECDD" stroke-width="5" fill="none" opacity=".9"/>
-     <g stroke="#F4ECDD" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"><path d="M60 392q15-8 30 0t30 0"/><path d="M420 380q15-8 30 0t30 0"/><path d="M250 414q15-8 30 0t30 0"/></g>
-     <path d="M300 172V346" stroke="#C2392D" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
-     <g transform="translate(318 236)"><rect x="-10" y="-4" width="20" height="26" rx="3" fill="#5b8fd1" stroke="#23407A" stroke-width="2.5"/><path d="M-13 -4h26l-4 -9h-18z" fill="#23407A"/></g>
-     <circle cx="284" cy="158" r="30" fill="#C2392D" opacity=".22"><animate attributeName="r" values="22;34;22" dur="3s" repeatCount="indefinite"/></circle>
-     <circle cx="284" cy="158" r="14" fill="#C2392D" stroke="#F4ECDD" stroke-width="4"/>
-     <path d="M30 96l-14 0m0 0l8-7m-8 7l8 7M570 88l14 0m0 0l-8-7m8 7l-8 7" stroke="#1D2633" stroke-width="3" stroke-linecap="round" fill="none"/>
-    </svg>
-    <span class="ml" style="left:4%;top:36%">Recanto do Indaiá</span>
-    <span class="ml s" style="left:56%;top:58%">Reservatório Sabesp</span>
-    <span class="ml s" style="left:58%;top:40%;background:#8fae86">Reserva natural</span>
-    <span class="ml s" style="left:52%;top:68%;background:#C2392D;color:#fff;border-color:#C2392D">800 m · 15 min a pé</span>
-    <span class="ml s" style="left:5%;top:14%">← Centro de Bertioga · 10 km</span>
-    <span class="ml s" style="right:4%;top:28%">Riviera · 15 min de carro →</span>
-    <span class="ml s sea" style="left:40%;top:88%">Praia do Indaiá</span>
+   <div class="mapbox gmap">
+    <iframe title="Mapa: Rua Washington de Curvelo Aguiar, Bertioga" src="https://maps.google.com/maps?q=Rua+Washington+de+Curvelo+Aguiar%2C+Bertioga+-+SP&z=15&hl=pt-BR&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <a class="gmap-fb" href="https://www.google.com/maps/search/?api=1&query=Rua+Washington+de+Curvelo+Aguiar%2C+Bertioga+-+SP" target="_blank" rel="noopener"><b>Rua Washington de Curvelo Aguiar</b><span>Praia do Indaiá, Bertioga · ver no Google Maps</span></a>
    </div>
    <div>
     <span class="kick">Localização</span>
@@ -555,7 +557,7 @@ body.bkp .bk-title h1{color:var(--sea2)}
      <div><b>10 km</b><h3>Centro de Bertioga</h3><p>Feira de artesanato, restaurantes, peixaria e o Forte São João.</p></div>
      <div><b>15 min de carro</b><h3>Riviera de São Lourenço</h3><p>Restaurantes, lojas e passeios.</p></div>
     </div>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Praia+do+Indai%C3%A1%2C+Bertioga+SP" target="_blank" rel="noopener" style="margin-top:24px">Abrir no Google Maps</a>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rua+Washington+de+Curvelo+Aguiar%2C+Bertioga+-+SP" target="_blank" rel="noopener" style="margin-top:24px">Abrir no Google Maps</a>
    </div>
   </div>
  </section>
@@ -807,7 +809,7 @@ function dpRender(){
   h+='<div class="dp-m"><h4>'+MES[m.getMonth()]+" "+m.getFullYear()+'</h4><div class="dp-g"><i>D</i><i>S</i><i>T</i><i>Q</i><i>Q</i><i>S</i><i>S</i>'+"<span></span>".repeat(m.getDay());
   for(let d=1;d<=dim;d++){
    const x=new Date(m.getFullYear(),m.getMonth(),d);let c=[],dis=x<today;
-   if(DP.step==="b"&&DP.a&&x>=DP.a&&x<add(DP.a,MIN)&&!same(x,DP.a))dis=true;
+   const near=DP.step==="b"&&DP.a&&x>DP.a&&x<add(DP.a,MIN);if(near)c.push("mn");
    if(same(x,DP.a))c.push("sa");if(same(x,DP.b))c.push("sb");
    if(DP.a&&end&&x>DP.a&&x<end)c.push("in");if(!DP.b&&same(x,end))c.push("hv");
    if(same(x,today))c.push("td");if(dis)c.push("off");
@@ -818,10 +820,12 @@ function dpRender(){
  $("dpMs").innerHTML=h;
 }
 $("dpMs").addEventListener("click",e=>{const t=e.target.closest("button[data-d]");if(!t||t.disabled)return;const x=parse(t.dataset.d);
+ if(t.classList.contains("mn")){const h=$("dpHint");h.textContent="A estadia mínima é de "+MIN+" noites. Escolha a saída a partir de "+fmtD(iso(add(DP.a,MIN)))+".";h.classList.add("warn");return}
+ $("dpHint").classList.remove("warn");
  if(DP.step==="a"||!DP.a||x<=DP.a){DP.a=x;if(DP.b&&nights(DP.a,DP.b)<MIN)DP.b=null;DP.step="b";dpRender();return}
  DP.b=x;dpRender();setTimeout(dpApply,380);
 });
-$("dpMs").addEventListener("mouseover",e=>{const t=e.target.closest("button[data-d]");if(DP.step!=="b"||DP.b||!t)return;DP.hover=parse(t.dataset.d);
+$("dpMs").addEventListener("mouseover",e=>{const t=e.target.closest("button[data-d]");if(DP.step!=="b"||DP.b||!t||t.classList.contains("mn"))return;DP.hover=parse(t.dataset.d);
  const n=DP.a&&DP.hover>DP.a?nights(DP.a,DP.hover):0;$("dpNights").textContent=n?n+" noite"+(n>1?"s":""):"";
  $("dpMs").querySelectorAll("button[data-d]").forEach(b=>{const y=parse(b.dataset.d);b.classList.toggle("in",!!(DP.a&&y>DP.a&&y<DP.hover));b.classList.toggle("hv",same(y,DP.hover)&&!b.disabled)})});
 dp.querySelectorAll(".dp-tab").forEach(t=>t.onclick=()=>{if(t.dataset.s==="b"&&!DP.a)return;DP.step=t.dataset.s;if(DP.step==="a"){}dpRender()});
@@ -833,6 +837,7 @@ dp.querySelector(".dp-x").onclick=dpClose;dp.querySelector(".dp-bg").onclick=dpC
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&dp.classList.contains("on"))dpClose()});
 document.querySelectorAll(".dtb").forEach(bt=>bt.addEventListener("click",e=>{e.preventDefault();dpOpen(bt.dataset.for)}));
 dtSync();
+{const fr=document.querySelector(".gmap iframe");if(fr&&/claudeusercontent|claude\.ai|localhost|127\.0\.0\.1/.test(location.hostname))fr.remove()}
 /* carrossel da hospedagem: 2 s */
 {const t=$("c2track"),F=FOTOS;let k=0,tm=null;
 t.innerHTML=F.map((f,i)=>'<div><img src="imagens/'+f[0]+'.jpg" alt="'+f[1]+'" loading="lazy"></div>').join("");
